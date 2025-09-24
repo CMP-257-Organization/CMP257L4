@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>lab1 cmp 257</title>
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>AUS Campus Connect</h1>
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: 
+brown;">
+<div class="container-fluid">
+<a class="navbar-brand" href="index.html">AUSCC</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-
+expanded="false" aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+<div class="navbar-nav">
+<a class="nav-link" aria-current="page" href="index.html">Home</a>
+<a class="nav-link active" href="eve.html">Submit Event</a>
+</div>
+</div>
+</div>
+</nav>
+<div class="container my-4">
+<h3 class="mb-4">Submit an Event</h3>
+<form>
+<div class="row g-3"> <! spac3 beteween columns>
+<div class="col-md-6">
+<label for="evename" class="form-label">Event Name</label>
+<input type="text" class="form-control" id="evename"
+name="eventname" required>
+</div>
+<div class="col-md-6">
+
+
+<label for="date" class="form-label">Date</label>
+<input type="date" class="form-control" id="date" name="date"
+required>
+</div>
+<div class="col-md-6">
+<label for="time" class="form-label">Time</label>
+<input type="time" class="form-control" id="time" name="time"
+required>
+</div>
+<div class="col-md-6">
+<label for="loc" class="form-label">Location</label>
+<input type="text" class="form-control" id="loc"
+name="eventlocation" required>
+</div>
+<div class="col-12">
+<label for="desc" class="form-label">Event Description</label>
+<textarea id="desc" class="form-control" name="eventdescription"
+rows="4"></textarea>
+</div>
+<div class="col-md-6">
+<label for="orgname" class="form-label">Organizer Name</label>
+<input type="text" class="form-control" id="orgname"
+name="organizername" required>
+</div>
+<div class="col-md-6">
+<label for="orgemail" class="form-label">Organizer Email</label>
+<input type="email" class="form-control" id="orgemail"
+name="organizeremail" required>
+</div>
+<div class="col-md-6">
+<label class="form-label d-block">Is this Event Open to all 
+Students?</label>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" id="yesallstudents"
+name="allstudentsyesno" value="Yes" required>
+<label class="form-check-label" for="yesallstudents">Yes</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" id="noallstudents"
+name="allstudentsyesno" value="No" required>
+<label class="form-check-label" for="noallstudents">No</label>
+</div>
+
+
+</div>
+<div class="col-md-6">
+<label class="form-label d-block">What type of event is 
+this?</label>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="checkbox" id="workshoptype"
+value="workshop">
+<label class="form-check-label"
+for="workshoptype">Workshop</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="checkbox" id="socialtype"
+value="social">
+<label class="form-check-label" for="socialtype">Social</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="checkbox" id="sportstype"
+value="sport">
+<label class="form-check-label" for="sportstype">Sports</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="checkbox" id="academictype"
+value="academic">
+<label class="form-check-label"
+for="academictype">Academic</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="checkbox" id="othertype"
+value="other">
+<label class="form-check-label" for="othertype">Other</label>
+</div>
+</div>
+<div class="col-12">
+<label for="eventdep" class="form-label">Select Department Hosting 
+Event</label>
+<select id="eventdep" name="department" class="form-select"
+required>
+<option value="CEN">CEN</option>
+<option value="SBA">SBA</option>
+<option value="CAS">CAS</option>
+<option value="CAAD">CAAD</option>
+<option value="OSA">OSA</option>
+<option value="Other">Other</option>
+</select>
+</div>
+
+
+
+<div class="col-12">
+<button type="reset" class="btn btn-danger">Reset</button>
+<button type="submit" class="btn btn-primary">Submit Event</button>
+</div>
+</div>
+</form>
+</div>
+<a href="index.html">◄ Back to Home</a>
+<footer>
+<p>© AUS Campus Connect<br><a
+href=https://www.instagram.com/ausharjah/?hl=en>Instagram</a></p>
+</footer>
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min
+.js"></script>
+</body>
